@@ -37,7 +37,7 @@ a { color: var(--accent); }
 
 <section id="fr" lang="fr">
 <h1>Supprimer mon compte Selo</h1>
-<p class="muted">Dernière mise à jour : 21 décembre 2026.</p>
+<p class="muted">Dernière mise à jour : 22 décembre 2026.</p>
 
 <p>Le compte Selo est facultatif. Si vous n'en avez pas créé, aucune donnée vous concernant n'est sur nos serveurs : désinstaller l'application suffit à tout effacer.</p>
 
@@ -48,23 +48,28 @@ a { color: var(--accent); }
 <li>Choisissez « Supprimer mon compte » et confirmez avec votre mot de passe.</li>
 </ol>
 
+<div id="web" hidden>
+<h2>Depuis le site</h2>
+<p>Connectez-vous à <a href="/compte/#donnees">votre compte</a>, ouvrez « Mes données » et choisissez « Supprimer mon compte ».</p>
+</div>
+
 <h2>Sans l'application</h2>
 <p>Écrivez à <a href="mailto:contact@selo-player.fr?subject=Suppression%20de%20mon%20compte%20Selo">contact@selo-player.fr</a> depuis l'adresse e-mail de votre compte, avec pour objet « Suppression de mon compte Selo ». Le compte est supprimé dans un délai de 30 jours au plus, et vous recevez une confirmation.</p>
 
 <h2>Ce qui est effacé</h2>
 <ul>
 <li>Votre adresse e-mail et l'empreinte de votre mot de passe.</li>
-<li>Toutes les données synchronisées : sources chiffrées, profils, favoris, « Ma liste » et reprises de lecture.</li>
-<li>Les sessions de vos appareils connectés.</li>
+<li>Toutes les données synchronisées : sources chiffrées, profils, favoris, chaînes regardées, « Ma liste » et reprises de lecture.</li>
+<li>Votre formule, le lien éventuel avec Discord et les sessions de vos appareils connectés.</li>
 </ul>
-<p>L'effacement est immédiat et définitif sur le serveur : rien n'est conservé. Les données enregistrées sur chacun de vos appareils y restent, jusqu'à ce que vous les supprimiez dans l'application ou que vous la désinstalliez.</p>
+<p>L'effacement est immédiat et définitif sur le serveur. Les données disparaissent des sauvegardes de sécurité en 30 jours au plus. Seul le numéro du compte supprimé, sans adresse ni nom, peut rester dans le journal d'administration. Les données enregistrées sur chacun de vos appareils y restent, jusqu'à ce que vous les supprimiez dans l'application ou que vous la désinstalliez.</p>
 
 <p>Pour en savoir plus, consultez la <a href="confidentialite.html">politique de confidentialité</a>.</p>
 </section>
 
 <section id="en" lang="en">
 <h1 style="margin-top:4rem">Delete my Selo account</h1>
-<p class="muted">Last updated: 21 December 2026.</p>
+<p class="muted">Last updated: 22 December 2026.</p>
 
 <p>The Selo account is optional. If you did not create one, no data about you is on our servers: uninstalling the app erases everything.</p>
 
@@ -81,13 +86,14 @@ a { color: var(--accent); }
 <h2>What is erased</h2>
 <ul>
 <li>Your e-mail address and your password hash.</li>
-<li>All synced data: encrypted sources, profiles, favourites, "My list" and resume points.</li>
-<li>The sessions of your signed-in devices.</li>
+<li>All synced data: encrypted sources, profiles, favourites, watched channels, "My list" and resume points.</li>
+<li>Your plan, any Discord link and the sessions of your signed-in devices.</li>
 </ul>
-<p>Erasure is immediate and permanent on the server: nothing is kept. The data stored on each of your devices stays there until you delete it in the app or uninstall it.</p>
+<p>Erasure is immediate and permanent on the server. The data disappears from security backups within 30 days at most. Only the number of the deleted account, with no address or name, may remain in the administration log. The data stored on each of your devices stays there until you delete it in the app or uninstall it.</p>
 
 <p>To learn more, read the <a href="confidentialite.html#en">privacy policy</a>.</p>
 </section>
 </main>
+<script>document.getElementById('web').hidden = location.hostname.endsWith('github.io');</script>
 </body>
 </html>
